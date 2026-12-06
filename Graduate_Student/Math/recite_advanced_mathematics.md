@@ -1044,6 +1044,14 @@ PS：莱布尼茨公式中的大C为杨辉三角的表示符号，其公式如�
 
 ![二元函数取极值的充分条件](../../images/1fa9b5009a82fec762abf58e04fc3fc4220ad0123e4f4a9315237c0b4426d4e1.png)
 
+![条件最值与拉格朗日乘数法](../../images/ce994815d2760bdfa359845389522f34b5ef2bcbd67136052da2aff42b67468a.png)
+
+![最远（近）点的垂线原理](../../images/459d450b6a549324656d1b98c30afb49892e3bc11af7054747e4b11c4400b1aa.png)
+
+![点到直线的距离公式](../../images/bea3df4d34b1859da173bc4dfc19eb0717643e81792feee63b84f19aa5b26d5f.png)
+
+![有界闭区域上连续函数的最值问题](../../images/c369ee03021577fac27e1fd5c6e70a2570cf159fe5e7c67e940f4697ce477b69.png)
+
 <br>
 
 ## 附录
